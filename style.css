@@ -1,0 +1,67 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: palevioletred; 
+
+.container {
+    text-align: center;
+    background-color: rgb(223, 68, 120);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(169, 128, 181, 0.1);
+    max-width: 90%;
+    width: 400px;
+}
+
+h1 {
+    color:black;
+    margin-bottom: 25px;
+}
+
+.advice-card {
+    background-color: palevioletred; 
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid purple;
+}
+
+#advice-text {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #28021f;
+    margin: 0 0 15px 0;
+    min-height: 50px; 
+}
+
+.count-display {
+    font-size: 0.9em;
+    color: #2e0505;
+    margin-top: 10px;
+    border-top: 1px dashed #330707;
+    padding-top: 10px;
+}
+
+#advice-count {
+    font-weight: bold;
+    color: #691e07; 
+}
+
+#get-advice-btn {
+    background-color: palevioletred; 
+    color: rgb(34, 2, 2);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+#get-advice-btn:hover {
+    background-color: #e8d996;
+}}
